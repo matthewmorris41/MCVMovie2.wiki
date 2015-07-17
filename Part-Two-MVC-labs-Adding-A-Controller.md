@@ -4,6 +4,7 @@ Part Two MVC labs
 
 the controller is named "HelloWorld Controller and the first method is named index.
 action names was ActionResult
+(the controller is the method, a method is a function in a class)
 it seemed to me that there was zero parameters.
 
 2) What are the default Controller and Action?
